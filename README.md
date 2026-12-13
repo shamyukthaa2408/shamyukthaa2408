@@ -4,26 +4,26 @@
 
 ## 👋 Hello, I'm Shamyukthaa
 
-<img src="intro.svg?v=3" alt="Intro" width="800"/>
+<img src="intro.svg?v=4" alt="Intro" width="860"/>
 
 </div>
 
 <br/>
 
 <div align="center">
-<img src="right-now.svg?v=3" alt="Right Now" width="800"/>
+<img src="right-now.svg?v=4" alt="Right Now" width="860"/>
 </div>
 
 <br/>
 
 <div align="center">
-<img src="toolkit.svg?v=3" alt="Toolkit" width="800"/>
+<img src="toolkit.svg?v=4" alt="Toolkit" width="860"/>
 </div>
 
 <br/>
 
 <div align="center">
-<img src="card.svg?v=3" alt="Trading Card" width="380"/>
+<img src="card.svg?v=4" alt="Trading Card" width="400"/>
 </div>
 
 <br/>
@@ -39,7 +39,7 @@
 <br/>
 
 <div align="center">
-<img src="say-hi.svg?v=3" alt="Say Hi" width="800"/>
+<img src="say-hi.svg?v=4" alt="Say Hi" width="860"/>
 </div>
 
 <br/>
